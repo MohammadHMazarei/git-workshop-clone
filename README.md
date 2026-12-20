@@ -9,4 +9,4 @@ Topics:
 - Merging
 - Pull Requests
 
-Amend example
+Amend

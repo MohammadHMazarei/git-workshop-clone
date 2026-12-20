@@ -8,3 +8,5 @@ Topics:
 - Branching
 - Merging
 - Pull Requests
+
+Amend example

@@ -3,6 +3,7 @@
 A simple repository for learning Git and GitHub.
 
 Topics:
+
 - Git basics
 - Branching
 - Merging
